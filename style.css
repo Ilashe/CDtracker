@@ -9,7 +9,7 @@
     --muted: #6b7280;
     --paper: #ffffff;
     --bg: #f5f7fb;
-    --border: #e5e7eb;
+    --border: #1dec16;
     --accent: #2563eb;
     /* link color */
     --accent-ink: #0b3b66;
@@ -77,7 +77,7 @@ body {
     padding: .55rem 1rem;
     font-weight: 600;
     text-decoration: none;
-    border: 2px solid rgba(255, 255, 255, .85);
+    border: 2px solid rgba(14, 241, 71, 0.85);
 }
 
 .btn-light {
